@@ -1,22 +1,23 @@
+# Organization
 - /
-  - usr
-    - lib
+  - user
+    - libraries
       - (architecture name)
         - (library name)
           - (version)
             - (library_name.1.0.so)
-    - bin
+    - binaries
       - (architecture name)
         - (binary name)
           - (version)
             - (binary_name.1.0)
     - local
-      - bin
+      - binaries
         - (architecture name)
           - (binary name)
             - (version)
               - (binary_name.1.0)
-      - lib
+      - libraries
         - (architecture name)
           - (library name)
             - (version)
@@ -33,33 +34,49 @@
     - templates
     - downloads
     - public
-    - .config
-      - (binary_name)
+    - .configurations
+      - (binary name)
         - (version)
     - .cache
-      - (binary_name)
+      - (binary name)
         - (version)
     - .local
-      - bin
+      - binaries
         - (architecture name)
           - (binary name)
             - (version)
               - (binary_name.1.0)
-      - lib
+      - libraries
         - (architecture name)
           - (library name)
             - (version)
               - (library_name.1.0.so)
       - share
-        - (binary_name)
+        - (binary name)
           - (version)
-  - dev
-  - mnt
-  - media
-  - proc
-  - tmp
+  - configurations
+    - (binary name)
+      - (version)
+  - cache
+    - (binary name)
+      - (version)
+  - public
+  - root
+  - devices
+  - mounts
+  - processes
   - boot
-  - etc
-  - opt
-  - srv
-  
+
+## Changes
+  - Renamed folders to their complete names and often plural, since it stores more than one of that thing.
+  - Move *sbin*, *bin*, *lib* from */ (root)* to *usr*, as it's planned to happen, it's already a symlink.
+  - Change of *lib* and *bin* structure to have sub-folders with the name of the library/binary with another sub-folder with versions, this allows the use of different versions of libraries and binary to be in the same system at the same time, there is also the option to have the version directly on the name and don't use sub-folders, which I prefer, but at that point maybe making the architecture part of the name too is a good idea? Not sure, since it would reduce consistency between *configurations* and *cache*.
+  - Change of *config*, *cache*, *share* to store the binary instead of a custom folder, with sub-folders for version.
+  - In */ (root)* changed *etc* to *config* and *tmp* to *cache* to stay consistent with *home*
+  - In */ (root)* rename *srv* to *public*, to stay consistent with *home* naming.
+  - Removed *opt*, because at the time, I don't see an use to it.
+  - Removed *media*, because I find it redundant.
+## What I would like to change, but I'm unsure
+  - Move *root* to *home*.
+## Disclosure
+This is just a experiment to make folder naming more consistent, also less minimized and to reduce redundancy.
