@@ -59,5 +59,7 @@
   - proc
   - tmp
   - boot
+  - etc
+  - opt
   - srv
   
