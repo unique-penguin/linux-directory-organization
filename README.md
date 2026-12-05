@@ -30,7 +30,7 @@
       - desktop
       - images
       - videos
-      - music
+      - musics
       - documents
       - templates
       - downloads
