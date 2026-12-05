@@ -23,43 +23,44 @@
             - (version)
               - (library_name.1.0.so)
       - share
-        - (binary_name)
-          - (version)
-  - home
-    - desktop
-    - images
-    - videos
-    - music
-    - documents
-    - templates
-    - downloads
-    - public
-    - .configurations
-      - (binary name)
-        - (version)
-    - .cache
-      - (binary name)
-        - (version)
-    - .local
-      - binaries
-        - (architecture name)
-          - (binary name)
-            - (version)
-              - (binary_name.1.0)
-      - libraries
-        - (architecture name)
-          - (library name)
-            - (version)
-              - (library_name.1.0.so)
-      - share
         - (binary name)
           - (version)
-  - configurations
-    - (binary name)
-      - (version)
-  - cache
-    - (binary name)
-      - (version)
+  - homes
+    - (user name)
+      - desktop
+      - images
+      - videos
+      - music
+      - documents
+      - templates
+      - downloads
+      - public
+      - .configurations
+        - (binary name)
+          - (version)
+      - .caches
+        - (binary name)
+          - (version)
+      - .local
+        - binaries
+          - (architecture name)
+            - (binary name)
+              - (version)
+                - (binary_name.1.0)
+        - libraries
+          - (architecture name)
+            - (library name)
+              - (version)
+                - (library_name.1.0.so)
+        - share
+          - (binary name)
+            - (version)
+    - configurations
+      - (binary name)
+        - (version)
+    - caches
+      - (binary name)
+        - (version)
   - public
   - root
   - devices
