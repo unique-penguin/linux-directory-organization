@@ -13,9 +13,10 @@ I would really like for comments on this, about improvements, maybe some feature
 ## What I would like to change, but I'm unsure
   - Move *root* to *home*, people keep saying it is for easy recovery, so I'm afraid to change that.
   - Flatten out the architecture and versioning.
+  - Change *user* for *local* and merge their libraries and binaries, it's redundant and all software should be installed by the package manager, but maybe testing grounds for software inside the current *local* is what keeps it alive? I'm not sure.
 ## Organization
 - /
-  - user
+  - user // machine shared software.
     - libraries
       - (architecture name)
         - (library name)
@@ -26,7 +27,7 @@ I would really like for comments on this, about improvements, maybe some feature
         - (binary name)
           - (version)
             - (binary_name.1.0)
-    - local
+    - local // parallel of $HOME/.local, but system wide, for hand installed software that differs from the OS distributor.
       - binaries
         - (architecture name)
           - (binary name)
@@ -40,6 +41,12 @@ I would really like for comments on this, about improvements, maybe some feature
       - share
         - (binary name)
           - (version)
+  - configurations // for system wide configurations
+    - (binary name)
+      - (version)
+  - caches // for system wide cache or temporary data
+    - (binary name)
+      - (version)
   - homes
     - (user name)
       - desktop
@@ -50,37 +57,31 @@ I would really like for comments on this, about improvements, maybe some feature
       - templates
       - downloads
       - public
-      - .configurations
+      - .configurations // configurations and user save data, like for saves in games
         - (binary name)
           - (version)
       - .caches
         - (binary name)
           - (version)
       - .local
-        - binaries
+        - binaries 
           - (architecture name)
             - (binary name)
               - (version)
                 - (binary_name.1.0)
-        - libraries
+        - libraries // shared libraries
           - (architecture name)
             - (library name)
               - (version)
                 - (library_name.1.0.so)
-        - share
+        - share // although many use these to store user created data, I feel it is more inclined to be used for resources that the binary needs, for games these would be textures, images, sounds, etc. 
           - (binary name)
             - (version)
-    - configurations
-      - (binary name)
-        - (version)
-    - caches
-      - (binary name)
-        - (version)
-  - public
-  - root
-  - devices
-  - mounts
+  - public // for machine public resources, parallel of public in $HOME
+  - root // root user home
+  - mounts // for mounted filesystems, being them short lived, temporary, removable, permanent, etc. if it mounts it goes here. (/mnt+/media)
   - processes
+  - devices
   - boot
   - var
   - run
