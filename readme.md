@@ -67,6 +67,8 @@
   - mounts
   - processes
   - boot
+  - var
+  - run
 
 ## Changes
   - Renamed folders to their complete names and often plural, since it stores more than one of that thing.
