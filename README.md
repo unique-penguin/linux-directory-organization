@@ -2,8 +2,62 @@
   - usr
     - lib
       - (architecture name)
+        - (library name)
+          - (version)
+            - (library_name.1.0.so)
     - bin
       - (architecture name)
         - (binary name)
           - (version)
-            - (example_binary_name.1.0)
+            - (binary_name.1.0)
+    - local
+      - bin
+        - (architecture name)
+          - (binary name)
+            - (version)
+              - (binary_name.1.0)
+      - lib
+        - (architecture name)
+          - (library name)
+            - (version)
+              - (library_name.1.0.so)
+      - share
+        - (binary_name)
+          - (version)
+  - home
+    - desktop
+    - images
+    - videos
+    - music
+    - documents
+    - templates
+    - downloads
+    - public
+    - .config
+      - (binary_name)
+        - (version)
+    - .cache
+      - (binary_name)
+        - (version)
+    - .local
+      - bin
+        - (architecture name)
+          - (binary name)
+            - (version)
+              - (binary_name.1.0)
+      - lib
+        - (architecture name)
+          - (library name)
+            - (version)
+              - (library_name.1.0.so)
+      - share
+        - (binary_name)
+          - (version)
+  - dev
+  - mnt
+  - media
+  - proc
+  - tmp
+  - boot
+  - srv
+  
