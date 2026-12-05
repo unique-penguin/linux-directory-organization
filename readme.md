@@ -1,4 +1,19 @@
-# Organization
+# Linux Folder Organization
+This is just a experiment to make folder naming more consistent, also less minimized and to reduce redundancy.
+I would really like for comments on this, about improvements, maybe some features that the old one had that I'm possible unaware of, I'm not interested in compatibility with old and current software I'm just trying to organize it in a new way.
+## Changes
+  - Renamed folders to their complete names and often plural, since it stores more than one of that thing.
+  - Move *sbin*, *bin*, *lib* from */ (root)* to *usr*, as it's planned to happen, it's already a symlink.
+  - Change of *lib* and *bin* structure to have sub-folders with the name of the library/binary with another sub-folder with versions, this allows the use of different versions of libraries and binary to be in the same system at the same time, there is also the option to have the version directly on the name and don't use sub-folders, which I prefer, but at that point maybe making the architecture part of the name too is a good idea? Not sure, since it would reduce consistency between *configurations* and *cache*.
+  - Change of *config*, *cache*, *share* to store the binary instead of a custom folder, with sub-folders for version.
+  - In */ (root)* changed *etc* to *config* and *tmp* to *cache* to stay consistent with *home*
+  - In */ (root)* rename *srv* to *public*, to stay consistent with *home* naming.
+  - Removed *opt*, because at the time, I don't see an use to it.
+  - Removed *media*, because I find it redundant.
+## What I would like to change, but I'm unsure
+  - Move *root* to *home*, people keep saying it is for easy recovery, so I'm afraid to change that.
+  - Flatten out the architecture and versioning.
+## Organization
 - /
   - user
     - libraries
@@ -69,17 +84,3 @@
   - boot
   - var
   - run
-
-## Changes
-  - Renamed folders to their complete names and often plural, since it stores more than one of that thing.
-  - Move *sbin*, *bin*, *lib* from */ (root)* to *usr*, as it's planned to happen, it's already a symlink.
-  - Change of *lib* and *bin* structure to have sub-folders with the name of the library/binary with another sub-folder with versions, this allows the use of different versions of libraries and binary to be in the same system at the same time, there is also the option to have the version directly on the name and don't use sub-folders, which I prefer, but at that point maybe making the architecture part of the name too is a good idea? Not sure, since it would reduce consistency between *configurations* and *cache*.
-  - Change of *config*, *cache*, *share* to store the binary instead of a custom folder, with sub-folders for version.
-  - In */ (root)* changed *etc* to *config* and *tmp* to *cache* to stay consistent with *home*
-  - In */ (root)* rename *srv* to *public*, to stay consistent with *home* naming.
-  - Removed *opt*, because at the time, I don't see an use to it.
-  - Removed *media*, because I find it redundant.
-## What I would like to change, but I'm unsure
-  - Move *root* to *home*.
-## Disclosure
-This is just a experiment to make folder naming more consistent, also less minimized and to reduce redundancy.
