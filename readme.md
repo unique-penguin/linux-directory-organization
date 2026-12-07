@@ -1,8 +1,8 @@
 # Linux directory organization
 ## My ideas
-Currently I find linux organization to be bad. Let's see what ideas I have about it.
+Currently I find GNU/linux organization to be bad. Let's see what ideas I have about it.
 I would like to follow the original UNIX design of having a central computer with terminals, with each terminal having a login for a user to connect.
-Let's also think that a home folder of a user is portable beetween system, so you can download it to a hard drive and install it an new organization's central computer.
+Let's also think that a home folder of a user is portable between system, so you can download it to a hard drive and install it an new organization's central computer.
 
 ## Configuration
 - /
