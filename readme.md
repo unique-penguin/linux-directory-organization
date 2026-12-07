@@ -4,7 +4,7 @@ Current UNIX directory organization is very redundant, so I decided to explore t
 ### Simplifying the usr directory and turning it into a normal user 
 The normal system is trying to move `lib`, `bin` and some others directories to `usr`, but inside `usr` there is still `local` that has a similar structure, that I believe should merge with it's father directory, and then be changed to a normal user in the system and moved to `home`, but still maintaining all it's resources available system wide. 
 ### Normal users sharing files with each other
-One positive side effect of having a `usr` that stores the system library is the easier file sharing between users, since the process would be very similar, you could use other users `libraries`, `binaries` and others as if they were normal `/lib` and `/bin`, of course all of this if that user allows it with permissions. 
+One positive side effect of having a `usr` that stores the system library is the easier file sharing between users, since the process would be very similar, you could use other users `libraries`, `binaries` and other user directories as if they were normal `/lib` and `/bin`, of course all of this if that user allows it with permissions. 
 ### The role of root 
 I'm still debating if `/home/root` and `/home/user` should merge and have their `configurations` directory permissions very strict, since I can imagine applications that have shared data between users be store inside the new `/home/user` `configurations` directory, maybe some sub-directory permissions be different from the others inside `configurations`? Not sure, so I will leave them as separate users for now. 
 ### Applications data, configurations, cache and others
