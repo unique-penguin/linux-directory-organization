@@ -1,1 +1,31 @@
+#Linux folder organization
+## My ideas
+Currently I find linux organization to be bad, 
 
+## Configuration
+- /
+  - user ($HOME)
+  - root ($HOME)
+  - home
+    - username ($HOME)
+  - devices
+  - run
+  - mounts
+  - processes
+  - boot
+  - temporary
+
+- $HOME (Any directory that could be considered a HOME for any kind of user)
+  - desktop
+  - documents
+  - images
+  - videos
+  - musics
+  - templates
+  - downloads
+  - public
+  - binaries
+  - libraries
+  - assets
+  - configurations
+  - cache
