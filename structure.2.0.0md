@@ -1,19 +1,11 @@
 #Linux folder organization
 ## My ideas
-Currently I find linux organization to be bad, 
+Currently I find linux organization to be bad, so let's follow a user centered use case.
 
 ## Configuration
 - /
   - user ($HOME)
-  - root ($HOME)
-  - home
-    - username ($HOME)
-  - devices
-  - run
-  - mounts
-  - processes
-  - boot
-  - temporary
+  - username ($HOME)
 
 - $HOME (Any directory that could be considered a HOME for any kind of user)
   - desktop
@@ -29,3 +21,9 @@ Currently I find linux organization to be bad,
   - assets
   - configurations
   - cache
+  - devices
+  - run
+  - mounts
+  - processes
+  - boot
+  - temporary
