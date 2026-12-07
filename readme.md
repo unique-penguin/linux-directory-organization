@@ -1,4 +1,4 @@
-#Linux folder organization
+# Linux folder organization
 ## My ideas
 Currently I find linux organization to be bad. Let's see what ideas I have about it.
 I would like to follow the original UNIX design of having a central computer with terminals, with each terminal having a login for a user to connect.
