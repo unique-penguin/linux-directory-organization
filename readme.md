@@ -1,23 +1,25 @@
 # Linux directory organization
 ## My ideas
-Currently I find GNU/linux organization not perfect. Let's see what ideas I have about it.
-I would like to follow the original UNIX design of having a central computer with terminals, with each terminal having a login for a user to connect.
-Let's also think that a home folder of a user is portable between system, so you can download it to a hard drive and install it an new organization's central computer.
-Since a user can have it's own libraries and binaries, let's allow users to share them with others, let's also move merge `/usr` and `/usr/local` and make it a user of the system,
-this way people can use it's resources like of any other user.
-
+Current UNIX directory organization is very redundant, so I decided to explore the idea of a new organization.
+### Simplifying the usr directory and turning it into a normal user 
+The normal system is trying to move `lib`, `bin` and some others directories to `usr`, but inside `usr` there is still `local` that has a similar structure, that I believe should merge with it's father directory, and then be changed to a normal user in the system and moved to `home`, but still maintaining all it's resources available system wide. 
+### Normal users sharing files with each other
+One positive side effect of having a `usr` that stores the system library is the easier file sharing between users, since the process would be very similar, you could use other users `libraries`, `binaries` and others as if they were normal `/lib` and `/bin`, of course all of this if that user allows it with permissions. 
+### The role of root 
+I'm still debating if `/home/root` and `/home/user` should merge and have their `configurations` directory permissions very strict, since I can imagine applications that have shared data between users be store inside the new `/home/user` `configurations` directory, maybe some sub-directory permissions be different from the others inside `configurations`? Not sure, so I will leave them as separate users for now. 
+### Applications data, configurations, cache and others
+In *XDG Base Directory* are defined `.config`, `.cache`, `.local/share` for data and `.local/state` for state, as directories, but I don't agree with some, because I see `.local/share`. `.config` and `.local/state` the same, they are all user specific data with the same purpose, to modify the application on start up, to show the user what it has defined in the previous session, with all this this we can rename `etc` to `configurations` and `var` to `cache`, because that is what they are, in a previous step I already explained that they would move to the new `usr` home, there is also one folder that I believe should be added, `assets` for application specific data that should be created when installing the application, for example, in games this could be backgrounds and/or textures.
 ## Configuration
 - /
-  - home (traditional GNU/Linux home folder) 
-    - user (it's resources are shared by the system, anything inside it can be read and executed by any user, but it shouldn't be used to manage the system)
-    - root (administrator of the system, can be any named user, root is just convention)
+  - home (traditional GNU/Linux home folder)
+    - user (all it's files are shared with all users by default, shouldn't be used for administration, because even configuration files are shared, possibly leaking important information)
+    - root (user administrator, shouldn't share any files)
     - user_name (individual user home folder with it's data)
-  - mounts (external filesystems mounted to the system)
+  - mounts (external filesystems mounted to the system, this is `mnt` and `media` merged)
   - processes (processes running on the system)
   - devices (devices connected to the system)
-  - run
   - boot
-
+  - run
 - /home/* directories
   - desktop
   - documents
@@ -31,6 +33,6 @@ this way people can use it's resources like of any other user.
   - binaries (executable programs)
   - libraries (shared libraries)
   - assets (program's required assets)
-  - configurations (program's created information)
-  - cache (program's recreatable data)
+  - configurations (program's created data, it's old .local/share, .local/state and .config all merged together)
+  - cache (program's recreatable data, that can be deleted without issues other than having to recreate them, like scanning the repo)
   - temporary (temporary data that is deleted on user logout or system power off)
