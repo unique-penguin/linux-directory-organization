@@ -21,6 +21,7 @@ Let's also think that a home folder of a user is portable beetween system, so yo
   - images
   - videos
   - musics
+  - projects
   - templates
   - downloads
   - public
