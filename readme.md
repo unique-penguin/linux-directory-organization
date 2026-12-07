@@ -7,7 +7,7 @@ Let's also think that a home folder of a user is portable between system, so you
 ## Configuration
 - /
   - home (traditional GNU/Linux home folder) 
-    - user (it's resources are shared by the system, anything inside it can be read and executed by any user, but it shouldn't be used to manage the system)
+    - share (it's resources are shared by the system, anything inside it can be read and executed by any user, but it shouldn't be used to manage the system)
     - root (administrator of the system, can be any named user, root is just convention)
     - user_name (individual user home folder with it's data)
   - mounts (external filesystems mounted to the system)
