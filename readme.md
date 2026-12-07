@@ -33,7 +33,7 @@ I always found it very odd that the `/tmp` was system wide, each user should hav
   - downloads
   - public
   - binaries (executable programs, this is `bin`)
-  - libraries (shared libraries)
+  - libraries (shared libraries, this is `lib` and `slib`)
   - assets (program's required assets)
   - configurations (program's created data, it's old `.local/share`, `.local/state` and `.config` all merged together)
   - cache (program's recreatable data, that can be deleted without issues other than having to recreate them, like scanning the repo)
