@@ -18,7 +18,7 @@ this way people can use it's resources like of any other user.
   - run
   - boot
 
-- /home/*
+- /home/* directories
   - desktop
   - documents
   - images
