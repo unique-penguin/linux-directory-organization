@@ -30,4 +30,4 @@ Let's also think that a home folder of a user is portable between system, so you
   - assets (program's required assets)
   - configurations (program's created information)
   - cache (program's recreatable data)
-  - temporary (temporary data that is deleted on user logout and system poweroff)
+  - temporary (temporary data that is deleted on user logout or system power off)
