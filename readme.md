@@ -6,8 +6,8 @@ Let's also think that a home folder of a user is portable between system, so you
 
 ## Configuration
 - /
-  - root (behaves like normal root, but it's resources are shared by the system, anything inside it can be read and executed by any user)
-  - home (traditional GNU/Linux home folder)
+  - home (traditional GNU/Linux home folder) 
+    - user (it's resources are shared by the system, anything inside it can be read and executed by any user)
     - user_name (individual user home folder with it's data)
   - mounts (external filesystems mounted to the system)
   - processes (processes running on the system)
@@ -15,7 +15,7 @@ Let's also think that a home folder of a user is portable between system, so you
   - run
   - boot
 
-- /root & /home/*
+- /home/*
   - desktop
   - documents
   - images
