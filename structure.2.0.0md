@@ -1,13 +1,21 @@
 #Linux folder organization
 ## My ideas
-Currently I find linux organization to be bad, so let's follow a user centered use case.
+Currently I find linux organization to be bad. Let's see what ideas I have about it.
+I would like to follow the original UNIX design of having a central computer with terminals, with each terminal having a login for a user to connect.
+Let's also think that a home folder of a user is portable beetween system, so you can download it to a hard drive and install it an new organization's central computer.
 
 ## Configuration
 - /
-  - user ($HOME)
-  - username ($HOME)
+  - root (behaves like normal root, but it's resources are shared by the system, anything inside it can be read and executed by any user)
+  - home (traditional linux home folder)
+    - user_name (individual user home folder with it's data)
+  - mounts (external filesystems mounted to the system)
+  - processes (processes running on the system)
+  - devices (devices connected to the system)
+  - run
+  - boot
 
-- $HOME (Any directory that could be considered a HOME for any kind of user)
+- /root & /home/*
   - desktop
   - documents
   - images
@@ -16,14 +24,9 @@ Currently I find linux organization to be bad, so let's follow a user centered u
   - templates
   - downloads
   - public
-  - binaries
-  - libraries
-  - assets
-  - configurations
-  - cache
-  - devices
-  - run
-  - mounts
-  - processes
-  - boot
-  - temporary
+  - binaries (executable programs)
+  - libraries (shared libraries)
+  - assets (program's required assets)
+  - configurations (program's created information)
+  - cache (program's recreatable data)
+  - temporary (temporary data that is deleted on user logout and system poweroff)
