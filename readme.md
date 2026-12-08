@@ -25,7 +25,7 @@ Mount and media are the same I just merged them. Boot, sys, now system, and mnt,
   - devices (devices connected to the system, this is `dev`) (virtual filesystem)
   - temporary (temporary data that is deleted on user logout or system power off, this is `tmp`) (virtual filesystem)
   - running (this is `run`) (virtual filesystem)
-  - system (this is sys) (virtual filesystem)
+  - system (this is `sys`) (virtual filesystem)
 - /home/* directories
   - desktop
   - documents
