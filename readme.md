@@ -15,15 +15,15 @@ Since, `tmp`, `proc`, `run` and `dev` are virtual filesystems specific to this m
 Mount and media are the same I just merged them. Boot, sys, now system, and mnt, now mounts, are machine specific directories, that are only relevant to this machine, that is why they need to stay on `/`. Mounts should have a sub-directory with the user and all it's mounts would be in there, following it's permissions.
 ## Configuration
 - /
-  - home (traditional GNU/Linux home folder)
+  - homes (this is `home`)
     - user (all it's files are shared with all users by default, shouldn't be used for administration, because even configuration files are shared, possibly leaking important information)
     - root (user administrator, shouldn't share any files)
     - user_name (individual user home folder with it's data)
-  - mounts (external filesystems mounted to the system, this is `mnt` and `media` merged)
+  - mounts (this is `mnt` and `media`, merged)
   - boot
-  - processes (processes running on the system, this is `proc`) (virtual filesystem)
-  - devices (devices connected to the system, this is `dev`) (virtual filesystem)
-  - temporary (temporary data that is deleted on user logout or system power off, this is `tmp`) (virtual filesystem)
+  - processes (this is `proc`) (virtual filesystem)
+  - devices (this is `dev`) (virtual filesystem)
+  - temporary (this is `tmp`) (virtual filesystem)
   - running (this is `run`) (virtual filesystem)
   - system (this is `sys`) (virtual filesystem)
 - /home/* directories
@@ -36,8 +36,8 @@ Mount and media are the same I just merged them. Boot, sys, now system, and mnt,
   - templates
   - downloads
   - public
-  - binaries (executable programs, this is `bin`)
-  - libraries (shared libraries, this is `lib` and `slib`)
-  - assets (program's required assets)
-  - configurations (program's created data, it's old `.local/share`, `.local/state` and `.config` all merged together)
-  - cache (program's recreatable data, that can be deleted without issues other than having to recreate them, like scanning the repo)
+  - binaries (this is `bin`)
+  - libraries (this is `lib` and `slib`, merged)
+  - assets (this where the assets of a program live, example, game's textures, gui files, fonts)
+  - configurations (program's created data, this is `.local/share`, `.local/state` and `.config`, merged)
+  - cache (this is `.cache`)
