@@ -11,8 +11,8 @@ I'm still debating if `/home/root` and `/home/user` should merge and have their 
 In *XDG Base Directory* are defined `.config`, `.cache`, `.local/share` for data and `.local/state` for state, as directories, but I don't agree with some, because I see `.local/share`, `.config` and `.local/state` the same, they are all user specific data with the same purpose, to modify the application on start up, to show the user what it has defined in the previous session, with all this this we can rename `etc` to `configurations` and `var` to `cache`, because that is what they are, in a previous step I already explained that they would move to the new `usr` home, there is also one folder that I believe should be added, `assets` for application specific data that should be created when installing the application, for example, in games this could be backgrounds and/or textures.
 ### tmp, proc, run and dev
 Since, `tmp`, `proc`, `run` and `dev` are virtual filesystems specific to this machine and only exist on that specific session they should stay on `/`, but have a sub-folder with the name a sub-directory with the name of the user to show which files are from what user with permissions set accordingly. I have little experience with these, so if it isn't possible or too convoluted please give other suggestions.
-### boot, mnt, media
-Mount and media are the same I just merged them. Boot and mnt, now mounts, are machine specific directories, that are only relevant to this machine, that is why they need to stay on `/`. Mounts should have a sub-directory with the user and all it's mounts would be in there, following his permissions.
+### boot, mnt, media and sys
+Mount and media are the same I just merged them. Boot, sys, now system, and mnt, now mounts, are machine specific directories, that are only relevant to this machine, that is why they need to stay on `/`. Mounts should have a sub-directory with the user and all it's mounts would be in there, following it's permissions.
 ## Configuration
 - /
   - home (traditional GNU/Linux home folder)
@@ -25,6 +25,7 @@ Mount and media are the same I just merged them. Boot and mnt, now mounts, are m
   - devices (devices connected to the system, this is `dev`) (virtual filesystem)
   - temporary (temporary data that is deleted on user logout or system power off, this is `tmp`) (virtual filesystem)
   - running (this is `run`) (virtual filesystem)
+  - system (this is sys) (virtual filesystem)
 - /home/* directories
   - desktop
   - documents
