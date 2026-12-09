@@ -26,7 +26,7 @@ Mount and media are the same I just merged them. Boot, sys, now system, and mnt,
   - temporary (this is `tmp`) (virtual filesystem)
   - running (this is `run`) (virtual filesystem)
   - system (this is `sys`) (virtual filesystem)
-- /home/* directories
+- /homes/* directories
   - desktop
   - documents
   - images
@@ -41,3 +41,6 @@ Mount and media are the same I just merged them. Boot, sys, now system, and mnt,
   - assets (this where the assets of a program live, example, game's textures, gui files, fonts)
   - configurations (program's created data, this is `.local/share`, `.local/state` and `.config`, merged)
   - cache (this is `.cache`)
+- ~/binaries/* and ~/libraries/* directories
+  - architecture_name (directory used to specify what architecture the contents inside were made for)
+
