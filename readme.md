@@ -39,7 +39,7 @@ Mount and media are the same I just merged them. Boot, sys, now system, and mnt,
   - binaries (this is `bin`)
   - libraries (this is `lib` and `slib`, merged)
   - assets (this where the assets of a program live, example, game's textures, gui files, fonts)
-  - configurations (program's created data, this is `.local/share`, `.local/state` and `.config`, merged)
+  - data (program's created data, this is `.local/share`, `.local/state` and `.config`, merged)
   - cache (this is `.cache`)
 - ~/binaries/* and ~/libraries/* directories
   - architecture_name (directory used to specify what architecture the contents inside were made for)
