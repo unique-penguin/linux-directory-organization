@@ -1,6 +1,8 @@
 # Linux directory organization
 ## My ideas
 Current UNIX directory organization is very redundant, so I decided to explore the idea of a new organization.
+## Resume
+Move everything system related to `usr` and turn it into a user.
 ### Simplifying the usr directory and turning it into a normal user 
 The normal system is trying to move `lib`, `bin` and some others directories to `usr`, but inside `usr` there is still `local` that has a similar structure, that I believe should merge with it's father directory, and then be changed to a normal user in the system and moved to `home`, but still maintaining all it's resources available system wide. 
 ### Normal users sharing files with each other
